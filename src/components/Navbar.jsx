@@ -28,11 +28,11 @@ export function Navbar() {
     <>
       <header className="navbar-wrapper">
         <nav className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`} aria-label="Main navigation">
-          <Link to="/" className="viral-wordmark" aria-label="Viral Home">
+          <Link to="/" className="viral-wordmark" aria-label="Qamar Home">
             <span className="viral-icon-box">
               <img src={ASSETS.viralIcon} alt="Viral icon" />
             </span>
-            <span>viral</span>
+            <span>Qamar</span>
           </Link>
 
           <div className="navbar-links-desktop">

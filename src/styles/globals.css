@@ -536,6 +536,12 @@ video {
 .hero-cta-btn {
   min-width: 159.34px;
   height: 59px;
+  background-color: #2563eb;
+  color: var(--white);
+}
+
+.hero-cta-btn:hover {
+  background-color: #1d4ed8;
 }
 
 .story-card-shell {
